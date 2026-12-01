@@ -1,0 +1,10 @@
+{
+  "domain": "music_agent_api",
+  "name": "MusicAgent API",
+  "version": "1.0.0",
+  "config_flow": true,
+  "dependencies": ["llm", "script"],
+  "documentation": "https://github.com/raffyhofner/music-agent-api",
+  "iot_class": "local_push",
+  "requirements": []
+}
